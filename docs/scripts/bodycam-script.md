@@ -44,12 +44,6 @@ The ESX restriction check compares `Player.job` directly with the configured job
 
 Invite the bot to your Discord server and give it permission to post and upload media in the chosen channel. Enable Discord Developer Mode to copy the server and channel IDs.
 
-:::warning
-When recording is enabled, clips, the player's Discord identifier and name, and the configured server and channel IDs are uploaded to the bodycam service. Microphone audio may be included if access is granted. Inform players and consider your server's privacy requirements before enabling recording.
-
-The client uploads clips even if `SendToUser` or `SendToChannel` is disabled; do not rely on these options to prevent uploads.
-:::
-
 ### Bodycam Sounds
 
 `DefaultBodycam` defines the default activation, deactivation, and interval sounds. Sound names refer to `.ogg` files in `html/sounds` without the file extension.
